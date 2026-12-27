@@ -14,10 +14,11 @@ timezone: America/New_York
 
 title: Hamza's blog
 
-tagline: Offensive security research, CVE write-ups, and penetration testing notes
+tagline: Offensive security notes and CVE research
 
 description: >-
-  Offensive security notes and CVE research
+  Offensive security notes and CVE research by
+  Hamza Al-Nawasreh, a security professional based in the Washington, D.C. area
 
 url: "https://hamzaalnawasreh.github.io"
 
